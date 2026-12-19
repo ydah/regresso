@@ -8,7 +8,7 @@ gemspec
 gem "rake", "~> 13.0"
 gem "rspec", "~> 3.12"
 gem "minitest", "~> 5.18"
-gem "webmock", "~> 3.18"
+gem "webmock", "~> 5.1"
 gem "yard", "~> 0.9"
 gem "redcarpet", "~> 3.6"
 gem "rdoc", "~> 6.7"
