@@ -6,12 +6,18 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ruby-%3E%3D%203.2-ruby.svg" alt="Ruby Version">
-  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License">
-  <a href="https://badge.fury.io/rb/regresso"><img src="https://badge.fury.io/rb/regresso.svg" alt="Gem Version" height="18"></a>
-  <a href="https://github.com/ydah/regresso/actions/workflows/main.yml">
-    <img src="https://github.com/ydah/regresso/actions/workflows/main.yml/badge.svg" alt="CI Status">
-  </a>
+  <a href="https://rubygems.org/gems/regresso"><img src="https://img.shields.io/gem/v/regresso?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
+  <a href="https://rubygems.org/gems/regresso"><img src="https://img.shields.io/gem/dt/regresso?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
+  <a href="regresso.gemspec"><img src="https://img.shields.io/badge/Ruby-3.2%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.2.0"></a>
+  <a href="https://github.com/ydah/regresso/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/regresso/main.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ydah/regresso/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/regresso/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
+  <a href="https://ydah.github.io/regresso/"><img src="https://img.shields.io/badge/website-project-317a66?style=flat-square" alt="Website"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
+  <a href="https://github.com/ydah/regresso/issues"><img src="https://img.shields.io/github/issues/ydah/regresso?style=flat-square&amp;label=issues" alt="Open issues"></a>
 </p>
 
 <p align="center">
